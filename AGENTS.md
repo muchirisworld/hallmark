@@ -39,6 +39,11 @@ Prefer components from `src/components/ui/`. These are shadcn/ui components buil
 
 Path aliases `#/*` → `./src/*` and `@/*` → `./src/*` (defined in both `tsconfig.json` `paths` and `package.json` `imports`). Either alias works.
 
+## CSS Conventions
+
+- **Global styles** go in `src/styles.css` (Tailwind imports, `@theme`, `@layer base`, CSS variables).
+- **Component styles** should use Tailwind utility classes directly in JSX. Avoid adding custom CSS classes to components — if a custom style is unavoidable, define it as a CSS variable in `src/styles.css` and reference that variable via a Tailwind utility class (e.g. `bg-my-var`). Do not add unscoped class-based styles in component files.
+
 ## Constraints
 
 - No CI/CD workflows exist.
@@ -84,3 +89,83 @@ Optimizing GSAP animations — prefer transforms, avoid layout thrashing, will-c
 ### gsap-utils
 
 `gsap.utils` helpers — clamp, mapRange, random, snap, toArray, wrap, pipe. Use for math/utility needs in animation code.
+
+### 12-principles-of-animation
+
+Audit animation code against Disney's 12 principles adapted for web. Use when reviewing motion, implementing animations, or checking animation quality. Outputs file:line findings.
+
+### animation-vocabulary
+
+Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term. Use when the user asks "what's it called when…" without knowing the name.
+
+### apple-design
+
+Apple's approach to interface design and fluid, physical motion — gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum, interruptible transitions, translucent materials, reduced-motion. Use when building or reviewing gesture-driven or Apple-style interfaces.
+
+### attention-architect
+
+Audits and designs the overall story arc, informational hierarchy, and visual pacing of website landing pages. Use when a user wants to structure a page, plan its scroll narrative, or review how it guides attention.
+
+### copy-auditor
+
+Audits and refines website landing page copywriting for structural hierarchy, message relevance, and cognitive friction. Use when evaluating, rewriting, or drafting homepage or landing page copy.
+
+### design-taste-frontend
+
+Anti-slop frontend skill for landing pages, portfolios, and redesigns. Reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, audit-first on redesigns, strict pre-flight check.
+
+### editorial-designer
+
+Audits and designs the visual rhythm, layout spacing, whitespace, and text compression of landing pages to mimic high-end interactive magazines and prevent reader fatigue. Use when reviewing page layout density, scannability, and scroll pacing.
+
+### emil-design-eng
+
+Encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software feel great. Use for top-tier microinteraction and motion craft.
+
+### fixing-motion-performance
+
+Audit and fix animation performance issues — layout thrashing, compositor properties, scroll-linked motion, blur effects. Use when animations stutter, transitions jank, or reviewing animation performance.
+
+### frontend-design
+
+Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and avoiding templated defaults.
+
+### high-end-visual-design
+
+Teaches the AI to design like a high-end agency. Defines exact fonts, spacing, shadows, card structures, and animations that make a website feel expensive. Blocks common defaults that make AI designs look generic.
+
+### image-to-code
+
+Elite website image-to-code skill. Generates design images first, deeply analyses them, then implements the website to match. Prefers large, readable, section-specific images over tiny compressed boards.
+
+### improve-animations
+
+Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritised audit and self-contained implementation plans. Read-only on source code — it plans improvements, does not apply them.
+
+### interaction-design
+
+Design and implement microinteractions, motion design, transitions, and user feedback patterns. Use when adding polish to UI interactions, implementing loading states, or creating delightful user experiences.
+
+### redesign-existing-projects
+
+Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design standards without breaking functionality.
+
+### review-animations
+
+Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.
+
+### text-to-lottie
+
+Create, edit, or fix Lottie/Bodymovin JSON animations for the local Skia Skottie player. Use for text-to-Lottie, SVG/logo/type animation, loaders/icons, state feedback, UI microinteractions, scene/camera motion, visual effects.
+
+### to-spring-or-not-to-spring
+
+Audit animation code for correct timing function selection. Use when reviewing motion implementations, debugging animations that feel wrong, or choosing between springs and easing. Outputs file:line findings.
+
+### transitions-dev
+
+Production-ready CSS transitions for web apps. Use when implementing notification badges, dropdowns, modals, panel reveals, page transitions, card resizes, number pop-ins, text swaps, icon swaps, success checks, avatar group hovers, or error state shakes.
+
+### visual-auditor
+
+Audits website key visuals, hero graphics, and interactive media against the Abstract-Literal / Relevant-Irrelevant Relevancy Plot. Use when evaluating, critiquing, or planning creative direction for landing page assets.
