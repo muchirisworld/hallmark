@@ -4,7 +4,7 @@ TanStack Start monorepo (React 19, TypeScript 6, Vite 8, Nitro, Tailwind v4, Bio
 
 ## Commands
 
-All commands require `bun --bun` prefix:
+All commands require `bun --bun` prefix (Bun is the package manager, not npm/pnpm/yarn):
 
 | Command | Script |
 |---|---|
@@ -15,6 +15,11 @@ All commands require `bun --bun` prefix:
 | format | `bun --bun run format` |
 | lint + format (check) | `bun --bun run check` |
 | regen route tree | `bun --bun run generate-routes` |
+| add a shadcn component | `bun --bun x shadcn@latest add button` |
+
+## UI Components
+
+Prefer components from `src/components/ui/`. These are shadcn/ui components built on **Base UI** (not Radix). Add new ones with `bun --bun x shadcn@latest add <component-name>`. Import them from `@/components/ui/<name>` or `#/components/ui/<name>`.
 
 ## Architecture
 
