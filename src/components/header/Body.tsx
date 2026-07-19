@@ -34,11 +34,21 @@ function getChars(word: string) {
 	});
 }
 
-/** Split into two horizontal rows — first row takes the ceiling half (e.g. 3+2 for 5 links). */
-function splitIntoRows(items: NavLink[]): Array<Array<{ link: NavLink; index: number }>> {
-	const firstRowCount = Math.ceil(items.length / 2);
+/** Split into three horizontal rows for balanced distribution. */
+function splitIntoRows(
+	items: NavLink[],
+): Array<Array<{ link: NavLink; index: number }>> {
 	const withIndex = items.map((link, index) => ({ link, index }));
-	return [withIndex.slice(0, firstRowCount), withIndex.slice(firstRowCount)];
+	if (items.length <= 3) {
+		return withIndex.map((item) => [item]);
+	}
+	const r1 = Math.ceil(items.length / 3);
+	const r2 = Math.ceil((items.length - r1) / 2);
+	return [
+		withIndex.slice(0, r1),
+		withIndex.slice(r1, r1 + r2),
+		withIndex.slice(r1 + r2),
+	];
 }
 
 export default function Body({
@@ -66,7 +76,6 @@ export default function Body({
 							selectedLink.isActive && selectedLink.index !== index;
 
 						return (
-							// biome-ignore lint/a11y/noStaticElementInteractions: hover tracking for sibling blur + image preview
 							<li
 								key={title}
 								className={`overflow-hidden transition-all duration-500 ease-out ${
@@ -75,16 +84,14 @@ export default function Body({
 										: "blur-none opacity-100 scale-100"
 								}`}
 								onMouseOver={() => setSelectedLink({ isActive: true, index })}
-								onMouseLeave={() =>
-									setSelectedLink({ isActive: false, index })
-								}
+								onMouseLeave={() => setSelectedLink({ isActive: false, index })}
 								onFocus={() => setSelectedLink({ isActive: true, index })}
 								onBlur={() => setSelectedLink({ isActive: false, index })}
 							>
 								<button
 									type="button"
 									onClick={() => onNavigate(href)}
-									className="flex cursor-pointer overflow-hidden border-0 bg-transparent p-0 font-heading text-[clamp(1.5rem,4.5vw,3.75rem)] font-extrabold uppercase leading-[0.9] tracking-tighter text-primary-dark transition-colors duration-300 hover:text-accent-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue focus-visible:ring-offset-2 sm:text-[clamp(1.75rem,4vw,4.25rem)] md:text-[clamp(2rem,3.5vw,4.5rem)]"
+									className="flex cursor-pointer border-0 bg-transparent py-1.5 px-0 font-heading text-[clamp(1.5rem,4.5vw,3.75rem)] font-extrabold uppercase leading-none tracking-tighter text-primary-dark transition-colors duration-300 hover:text-accent-blue focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue focus-visible:ring-offset-2 sm:text-[clamp(1.75rem,4vw,4.25rem)] md:text-[clamp(2rem,3.5vw,4.5rem)]"
 								>
 									{getChars(title)}
 								</button>
