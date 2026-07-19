@@ -90,9 +90,11 @@ export const background: Variants = {
 export const height: Variants = {
 	initial: {
 		height: 0,
+		opacity: 0,
 	},
 	enter: {
 		height: "55vh",
+		opacity: 1,
 		transition: {
 			duration: 0.8,
 			ease: navEaseOut,
@@ -100,6 +102,7 @@ export const height: Variants = {
 	},
 	exit: {
 		height: 0,
+		opacity: 0,
 		transition: {
 			duration: 0.8,
 			ease: navEaseOut,
