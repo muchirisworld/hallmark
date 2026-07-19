@@ -149,6 +149,51 @@ body {
   }
 }
 
+/* ── Site header: morphing burger icon ─────────────────────────── */
+.burger {
+  width: 22.5px;
+  height: 12px;
+  position: relative;
+  pointer-events: none;
+}
+
+.burger::after,
+.burger::before {
+  content: "";
+  display: block;
+  height: 1px;
+  width: 100%;
+  background-color: currentColor;
+  position: absolute;
+  left: 0;
+  top: 50%;
+  margin-top: -0.5px;
+  transition: transform 1s cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.burger::after {
+  transform: translateY(-3.5px);
+}
+
+.burger::before {
+  transform: translateY(3.5px);
+}
+
+.burger-active::after {
+  transform: translateY(0) rotate(45deg);
+}
+
+.burger-active::before {
+  transform: translateY(0) rotate(-45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .burger::after,
+  .burger::before {
+    transition-duration: 0.15s;
+  }
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;

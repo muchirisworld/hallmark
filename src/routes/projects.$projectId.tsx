@@ -2,7 +2,6 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import {
-	ArrowLeft,
 	CheckCircle2,
 	ChevronRight,
 	Cpu,
@@ -362,15 +361,8 @@ function ProjectDetails() {
 			ref={containerRef}
 			className={`min-h-screen ${project.bgColor} ${project.textColor} transition-colors duration-500 overflow-x-hidden`}
 		>
-			{/* Fixed Header & Navigation */}
-			<header className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 md:px-12 py-6 backdrop-blur-md border-b border-current/10 bg-black/10">
-				<Link
-					to="/"
-					className="flex items-center gap-2 font-heading text-xs font-bold tracking-widest uppercase hover:text-accent-blue transition-colors duration-300"
-				>
-					<ArrowLeft className="size-4" />
-					BACK TO STUDIO
-				</Link>
+			{/* Project sub-bar — sits under the global site Header */}
+			<div className="fixed top-[60px] md:top-[70px] left-0 right-0 z-40 flex items-center justify-between px-6 md:px-12 py-3 backdrop-blur-md border-b border-current/10 bg-black/10">
 				<span className="font-sans text-[10px] tracking-widest uppercase opacity-60">
 					[ PROJECT {"//"} {project.title} ]
 				</span>
@@ -390,7 +382,7 @@ function ProjectDetails() {
 						</Link>
 					))}
 				</div>
-			</header>
+			</div>
 
 			{/* Project Hero Section */}
 			<section

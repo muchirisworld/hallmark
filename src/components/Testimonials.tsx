@@ -71,9 +71,8 @@ export default function Testimonials() {
 			const w = canvas.width;
 			const h = canvas.height;
 
-			// Dark background fill
-			ctx.fillStyle = "#0D0D0D";
-			ctx.fillRect(0, 0, w, h);
+			// Clear the canvas to allow transparency
+			ctx.clearRect(0, 0, w, h);
 
 			// Draw generative smoke waves
 			ctx.save();
@@ -116,7 +115,7 @@ export default function Testimonials() {
 	}, []);
 
 	return (
-		<section className="relative w-full bg-primary-dark text-primary-light py-24 md:py-36 px-6 md:px-24 select-none overflow-hidden border-t border-primary-light/10">
+		<section className="relative w-full bg-transparent text-primary-light py-24 md:py-36 px-6 md:px-24 select-none overflow-hidden border-t border-primary-light/10">
 			{/* Background Smoke Canvas */}
 			<canvas
 				ref={canvasRef}

@@ -4,6 +4,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
 import { useEffect, useRef, useState } from "react";
 
+import BackgroundParallax from "@/components/BackgroundParallax";
 import BentoGrid from "@/components/BentoGrid";
 import CustomCursor from "@/components/CustomCursor";
 import FieldNotesCollage from "@/components/FieldNotesCollage";
@@ -39,6 +40,9 @@ function Home() {
 			smoothWheel: true,
 		});
 
+		// @ts-expect-error
+		window.lenis = lenis;
+
 		lenis.on("scroll", ScrollTrigger.update);
 
 		const tickHandler = (time: number) => {
@@ -51,6 +55,8 @@ function Home() {
 		});
 
 		return () => {
+			// @ts-expect-error
+			window.lenis = undefined;
 			lenis.destroy();
 			gsap.ticker.remove(tickHandler);
 		};
@@ -98,68 +104,8 @@ function Home() {
 				{/* Thin viewport border lines */}
 				<div className="absolute inset-4 md:inset-6 border border-current opacity-10 transition-all duration-700" />
 
-				{/* Content corners */}
-				<div className="absolute inset-6 md:inset-8 flex flex-col justify-between h-[calc(100%-3rem)] md:h-[calc(100%-4rem)]">
-					{/* Top Row */}
-					<div className="flex justify-between items-center w-full font-heading text-xs font-bold tracking-widest uppercase">
-						{/* Logo */}
-						<a
-							href="/"
-							className="pointer-events-auto flex items-center gap-3 group"
-						>
-							<svg
-								viewBox="0 0 100 100"
-								className="size-5 text-accent-blue"
-								fill="none"
-								stroke="currentColor"
-								strokeWidth="2.5"
-							>
-								<title>Meridian Brand Icon</title>
-								<path d="M 42,20 A 30,30 0 0,0 42,80" />
-								<path d="M 58,20 A 30,30 0 0,1 58,80" />
-								<line x1="50" y1="12" x2="50" y2="88" strokeDasharray="3,3" />
-							</svg>
-							<span className="group-hover:text-accent-blue transition-colors duration-300">
-								MERIDIAN
-							</span>
-						</a>
-
-						{/* Menu Navigation */}
-						<nav className="hidden md:flex gap-8">
-							<a
-								href="#work"
-								className="pointer-events-auto hover:text-accent-blue transition-colors duration-300"
-							>
-								WORK
-							</a>
-							<a
-								href="#services"
-								className="pointer-events-auto hover:text-accent-blue transition-colors duration-300"
-							>
-								SERVICES
-							</a>
-							<a
-								href="#studio"
-								className="pointer-events-auto hover:text-accent-blue transition-colors duration-300"
-							>
-								STUDIO
-							</a>
-							<a
-								href="#archive"
-								className="pointer-events-auto hover:text-accent-blue transition-colors duration-300"
-							>
-								ARCHIVE
-							</a>
-							<a
-								href="#contact"
-								className="pointer-events-auto hover:text-accent-blue transition-colors duration-300"
-							>
-								CONTACT
-							</a>
-						</nav>
-					</div>
-
-					{/* Bottom Row */}
+				{/* Bottom metadata row — logo lives in the global Header */}
+				<div className="absolute inset-6 md:inset-8 flex flex-col justify-end h-[calc(100%-3rem)] md:h-[calc(100%-4rem)]">
 					<div className="flex justify-between items-end w-full font-sans text-[10px] tracking-widest uppercase">
 						<span>[ NYC {"//"} GMT-4 ]</span>
 						<span>
@@ -203,7 +149,9 @@ function Home() {
 
 				{/* Section 7: Dark Testimonials */}
 				<div id="testimonials-section" ref={testimonialsRef}>
-					<Testimonials />
+					<BackgroundParallax imageUrl="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80">
+						<Testimonials />
+					</BackgroundParallax>
 				</div>
 
 				{/* Section 8: Footers & spring CTA */}
