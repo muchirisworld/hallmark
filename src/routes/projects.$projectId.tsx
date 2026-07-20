@@ -54,9 +54,9 @@ const projectData: Record<
 			"Lead Capture System",
 			"CRM Integration",
 		],
-		themeColor: "#1A4BFF",
-		textColor: "text-white",
-		bgColor: "bg-[#0A0B0E]",
+		themeColor: "#7B2FFF",
+		textColor: "text-primary-light",
+		bgColor: "bg-obsidian",
 		tag: "B2B SERVICE BUSINESS",
 		heroImage:
 			"https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
@@ -85,9 +85,9 @@ const projectData: Record<
 			"Email Capture Flow",
 			"Checkout Optimisation",
 		],
-		themeColor: "#C86446",
-		textColor: "text-[#2B2A27]",
-		bgColor: "bg-[#F7F5F0]",
+		themeColor: "#A855F7",
+		textColor: "text-primary-light",
+		bgColor: "bg-deep-violet",
 		tag: "DTC CONSUMER BRAND",
 		heroImage:
 			"https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=1200&q=80",
@@ -116,9 +116,9 @@ const projectData: Record<
 			"Onboarding Flow",
 			"Trial-to-Paid Automation",
 		],
-		themeColor: "#00FF87",
-		textColor: "text-white",
-		bgColor: "bg-[#050505]",
+		themeColor: "#C4A8FF",
+		textColor: "text-primary-light",
+		bgColor: "bg-obsidian",
 		tag: "B2B SOFTWARE PRODUCT",
 		heroImage:
 			"https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&w=1200&q=80",
@@ -147,9 +147,9 @@ const projectData: Record<
 			"CRM Configuration",
 			"Internal Tooling",
 		],
-		themeColor: "#7B2CBF",
-		textColor: "text-[#1C1A22]",
-		bgColor: "bg-[#FDFCFF]",
+		themeColor: "#7B2FFF",
+		textColor: "text-primary-light",
+		bgColor: "bg-deep-violet",
 		tag: "OPERATIONS & AUTOMATION",
 		heroImage:
 			"https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
@@ -566,7 +566,7 @@ function ProjectDetails() {
 								</div>
 							</div>
 
-							<div className="lg:col-span-8 flex flex-col justify-between bg-[#0e1015] rounded-xl border border-white/10 p-8 min-h-[350px] relative overflow-hidden">
+							<div className="lg:col-span-8 flex flex-col justify-between bg-obsidian rounded-xl border border-white/10 p-8 min-h-[350px] relative overflow-hidden">
 								{/* Grid matrix overlay for high-vibe simulation */}
 								<div
 									className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.02)_1px,transparent_1px)] bg-[size:20px_20px] pointer-events-none"
@@ -627,9 +627,9 @@ function ProjectDetails() {
 
 					{/* 2. ATLAS COFFEE INTERACTIVE DEMO */}
 					{project.id === "atlas-coffee" && (
-						<div className="grid grid-cols-1 lg:grid-cols-12 gap-12 bg-white/90 text-[#2B2A27] rounded-2xl border border-[#2B2A27]/10 p-6 md:p-10 shadow-lg">
+						<div className="grid grid-cols-1 lg:grid-cols-12 gap-12 bg-deep-surface text-primary-light rounded-2xl border border-white/10 p-6 md:p-10 shadow-lg">
 							<div className="lg:col-span-4 flex flex-col gap-6">
-								<h3 className="font-heading text-lg font-bold uppercase border-b border-[#2B2A27]/10 pb-4">
+								<h3 className="font-heading text-lg font-bold uppercase border-b border-white/10 pb-4">
 									SENSORY PARALLEL MAP
 								</h3>
 								<div className="flex flex-col gap-4">
@@ -644,7 +644,7 @@ function ProjectDetails() {
 												onChange={(e) =>
 													setTasteAcidity(parseInt(e.target.value, 10))
 												}
-												className="w-full h-1 bg-[#2B2A27]/10 appearance-none cursor-pointer accent-[#C86446] mt-2 block"
+												className="w-full h-1 bg-white/10 appearance-none cursor-pointer accent-bright-purple mt-2 block"
 											/>
 										</label>
 									</div>
@@ -659,7 +659,7 @@ function ProjectDetails() {
 												onChange={(e) =>
 													setTasteBody(parseInt(e.target.value, 10))
 												}
-												className="w-full h-1 bg-[#2B2A27]/10 appearance-none cursor-pointer accent-[#C86446] mt-2 block"
+												className="w-full h-1 bg-white/10 appearance-none cursor-pointer accent-bright-purple mt-2 block"
 											/>
 										</label>
 									</div>
@@ -674,13 +674,13 @@ function ProjectDetails() {
 												onChange={(e) =>
 													setTasteSweetness(parseInt(e.target.value, 10))
 												}
-												className="w-full h-1 bg-[#2B2A27]/10 appearance-none cursor-pointer accent-[#C86446] mt-2 block"
+												className="w-full h-1 bg-white/10 appearance-none cursor-pointer accent-bright-purple mt-2 block"
 											/>
 										</label>
 									</div>
 								</div>
 
-								<div className="flex flex-col gap-2 border-t border-[#2B2A27]/10 pt-4">
+								<div className="flex flex-col gap-2 border-t border-white/10 pt-4">
 									<span className="font-sans text-xs font-bold tracking-wider opacity-60">
 										ORIGIN:
 									</span>
@@ -712,8 +712,8 @@ function ProjectDetails() {
 													}}
 													className={`text-center font-sans text-xs font-bold px-3 py-2 rounded border transition-colors ${
 														tasteRegion === reg
-															? "bg-[#C86446] text-white border-[#C86446]"
-															: "bg-black/5 text-[#2B2A27] border-transparent hover:bg-black/10"
+															? "bg-electric-purple text-white border-electric-purple"
+															: "bg-white/5 text-primary-light/80 border-transparent hover:bg-white/10"
 													}`}
 												>
 													{reg.toUpperCase()}
@@ -724,19 +724,19 @@ function ProjectDetails() {
 								</div>
 							</div>
 
-							<div className="lg:col-span-8 flex flex-col justify-between bg-[#FDFCFA] rounded-xl border border-[#2B2A27]/10 p-8 min-h-[350px] shadow-inner relative">
+							<div className="lg:col-span-8 flex flex-col justify-between bg-obsidian rounded-xl border border-white/10 p-8 min-h-[350px] shadow-inner relative">
 								{/* Fine lines sensory visualization chart */}
 								<div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-5">
-									<div className="size-[200px] rounded-full border-[10px] border-[#2B2A27]" />
-									<div className="absolute size-[100px] rounded-full border-4 border-[#2B2A27]" />
+									<div className="size-[200px] rounded-full border-[10px] border-white" />
+									<div className="absolute size-[100px] rounded-full border-4 border-white" />
 								</div>
 
-								<div className="flex justify-between items-start border-b border-[#2B2A27]/10 pb-4 font-serif">
+								<div className="flex justify-between items-start border-b border-white/10 pb-4 font-serif">
 									<div>
-										<span className="font-sans text-[10px] font-bold text-[#C86446] tracking-widest uppercase">
+										<span className="font-sans text-[10px] font-bold text-soft-lavender tracking-widest uppercase">
 											SINGLE-ORIGIN MAP SERIES
 										</span>
-										<h4 className="font-heading text-2xl font-bold text-[#2B2A27] mt-1">
+										<h4 className="font-heading text-2xl font-bold text-primary-light mt-1">
 											{tasteRegion.toUpperCase()}
 										</h4>
 									</div>
@@ -749,15 +749,15 @@ function ProjectDetails() {
 								<div className="my-8 flex gap-8 items-center">
 									{/* Custom tactile map block */}
 									<div className="w-1/2 flex flex-col gap-4 font-sans">
-										<div className="flex justify-between border-b border-black/5 pb-1 text-xs">
+										<div className="flex justify-between border-b border-white/5 pb-1 text-xs">
 											<span>FLAVOR VELOCITY</span>
 											<span className="font-bold">HIGH</span>
 										</div>
-										<div className="flex justify-between border-b border-black/5 pb-1 text-xs">
+										<div className="flex justify-between border-b border-white/5 pb-1 text-xs">
 											<span>ROAST PROFILE</span>
 											<span className="font-bold">LIGHT-MID</span>
 										</div>
-										<div className="flex justify-between border-b border-black/5 pb-1 text-xs">
+										<div className="flex justify-between border-b border-white/5 pb-1 text-xs">
 											<span>ALTITUDE</span>
 											<span className="font-bold">
 												{tasteRegion === "Ethiopia"
@@ -773,7 +773,7 @@ function ProjectDetails() {
 									<div className="w-1/2 flex justify-center relative">
 										<svg
 											viewBox="0 0 100 100"
-											className="size-32 text-[#2B2A27]"
+											className="size-32 text-primary-light"
 										>
 											<title>Sensory Map Visualizer</title>
 											<polygon
@@ -786,15 +786,15 @@ function ProjectDetails() {
 											{/* Render sensory shape based on sensory inputs */}
 											<polygon
 												points={`50,${50 - tasteAcidity * 0.4} ${50 + tasteBody * 0.4},50 50,${50 + tasteSweetness * 0.4} ${50 - tasteAcidity * 0.4},50`}
-												fill="rgba(200, 100, 70, 0.25)"
-												stroke="#C86446"
+												fill="rgba(168, 85, 247, 0.25)"
+												stroke="#A855F7"
 												strokeWidth="2.0"
 											/>
 										</svg>
 									</div>
 								</div>
 
-								<div className="flex justify-between text-[10px] font-sans text-[#2B2A27]/50 pt-4 border-t border-[#2B2A27]/10">
+								<div className="flex justify-between text-[10px] font-sans text-primary-light/50 pt-4 border-t border-white/10">
 									<span>LABEL VER: AL-8A</span>
 									<span>EST. ROAST LAB {"//"} NEW YORK</span>
 								</div>
@@ -838,7 +838,7 @@ function ProjectDetails() {
 											onChange={(e) =>
 												setSpringStiffness(parseInt(e.target.value, 10))
 											}
-											className="w-full h-1 bg-white/10 appearance-none cursor-pointer accent-[#00FF87]"
+											className="w-full h-1 bg-white/10 appearance-none cursor-pointer accent-electric-purple"
 										/>
 									</div>
 
@@ -857,7 +857,7 @@ function ProjectDetails() {
 											onChange={(e) =>
 												setSpringDamping(parseInt(e.target.value, 10))
 											}
-											className="w-full h-1 bg-white/10 appearance-none cursor-pointer accent-[#00FF87]"
+											className="w-full h-1 bg-white/10 appearance-none cursor-pointer accent-electric-purple"
 										/>
 									</div>
 
@@ -876,7 +876,7 @@ function ProjectDetails() {
 											onChange={(e) =>
 												setSpringMass(parseInt(e.target.value, 10))
 											}
-											className="w-full h-1 bg-white/10 appearance-none cursor-pointer accent-[#00FF87]"
+											className="w-full h-1 bg-white/10 appearance-none cursor-pointer accent-electric-purple"
 										/>
 									</div>
 								</div>
@@ -924,9 +924,9 @@ function ProjectDetails() {
 
 					{/* 4. APEX FABRIC INTERACTIVE DEMO */}
 					{project.id === "apex-fabric" && (
-						<div className="grid grid-cols-1 lg:grid-cols-12 gap-12 bg-white/95 text-[#1C1A22] border border-[#1C1A22]/15 rounded-2xl p-6 md:p-10 shadow-xl">
+						<div className="grid grid-cols-1 lg:grid-cols-12 gap-12 bg-deep-surface text-primary-light border border-white/10 rounded-2xl p-6 md:p-10 shadow-xl">
 							<div className="lg:col-span-4 flex flex-col gap-6">
-								<h3 className="font-heading text-lg font-bold uppercase border-b border-[#1C1A22]/10 pb-4">
+								<h3 className="font-heading text-lg font-bold uppercase border-b border-white/10 pb-4">
 									FABRIC RENDER MATRIX
 								</h3>
 								<div className="flex flex-col gap-2">
@@ -955,8 +955,8 @@ function ProjectDetails() {
 												}
 												className={`w-full text-left font-sans text-xs font-bold px-4 py-3 rounded border transition-all ${
 													fabricTheme === t.id
-														? "bg-accent-blue text-white border-accent-blue"
-														: "bg-black/5 text-[#1C1A22]/70 border-transparent hover:bg-black/10"
+														? "bg-electric-purple text-white border-electric-purple"
+														: "bg-white/5 text-primary-light/70 border-transparent hover:bg-white/10"
 												}`}
 											>
 												{t.label}
@@ -965,7 +965,7 @@ function ProjectDetails() {
 									</div>
 								</div>
 
-								<div className="flex flex-col gap-2 border-t border-[#1C1A22]/10 pt-4">
+								<div className="flex flex-col gap-2 border-t border-white/10 pt-4">
 									<span className="font-sans text-xs font-bold opacity-60">
 										CONTRAST CHECKER:
 									</span>
@@ -974,8 +974,8 @@ function ProjectDetails() {
 										onClick={() => setFabricContrastPass(!fabricContrastPass)}
 										className={`flex items-center justify-between font-sans text-xs font-bold px-4 py-3 rounded border transition-colors ${
 											fabricContrastPass
-												? "bg-green-100 text-green-800 border-green-200"
-												: "bg-red-100 text-red-800 border-red-200"
+												? "bg-green-500/20 text-green-300 border-green-500/30"
+												: "bg-red-500/20 text-red-300 border-red-500/30"
 										}`}
 									>
 										<span>WCAG AAA COMPLIANCE</span>
@@ -986,17 +986,17 @@ function ProjectDetails() {
 								</div>
 							</div>
 
-							<div className="lg:col-span-8 flex flex-col justify-between bg-[#FDFCFF] rounded-xl border border-black/10 p-8 min-h-[350px] shadow-sm relative">
-								<div className="flex justify-between items-start border-b border-black/5 pb-4">
+							<div className="lg:col-span-8 flex flex-col justify-between bg-obsidian rounded-xl border border-white/10 p-8 min-h-[350px] shadow-sm relative">
+								<div className="flex justify-between items-start border-b border-white/10 pb-4">
 									<div>
-										<span className="font-sans text-[10px] font-bold text-accent-blue tracking-widest uppercase">
+										<span className="font-sans text-[10px] font-bold text-soft-lavender tracking-widest uppercase">
 											COMPONENT TEST-ENVIRONMENT
 										</span>
-										<h4 className="font-heading text-lg font-bold text-black mt-1">
+										<h4 className="font-heading text-lg font-bold text-primary-light mt-1">
 											PRODUCT CARD WIDGET
 										</h4>
 									</div>
-									<span className="font-mono text-[10px] text-black/40">
+									<span className="font-mono text-[10px] text-primary-light/40">
 										V4.0.0
 									</span>
 								</div>
@@ -1004,53 +1004,53 @@ function ProjectDetails() {
 								{/* Dynamic component rendering based on theme selection */}
 								<div className="my-8 flex justify-center">
 									{fabricTheme === "wireframe" && (
-										<div className="w-[280px] border border-dashed border-[#1C1A22]/30 rounded-xl p-4 flex flex-col gap-4">
-											<div className="w-full aspect-[16/10] bg-black/5 border border-dashed border-black/20 flex items-center justify-center text-[10px] font-mono text-black/40">
+										<div className="w-[280px] border border-dashed border-white/30 rounded-xl p-4 flex flex-col gap-4">
+											<div className="w-full aspect-[16/10] bg-white/5 border border-dashed border-white/20 flex items-center justify-center text-[10px] font-mono text-primary-light/40">
 												[IMAGE CONTAINER]
 											</div>
-											<div className="h-4 w-2/3 bg-black/10 rounded" />
-											<div className="h-3 w-1/2 bg-black/5 rounded" />
-											<div className="h-8 w-full border border-dashed border-[#1C1A22]/20 rounded-md" />
+											<div className="h-4 w-2/3 bg-white/10 rounded" />
+											<div className="h-3 w-1/2 bg-white/5 rounded" />
+											<div className="h-8 w-full border border-dashed border-white/20 rounded-md" />
 										</div>
 									)}
 
 									{fabricTheme === "raw" && (
-										<div className="w-[280px] border border-[#1C1A22] rounded-xl p-4 flex flex-col gap-4 font-mono text-[10px] text-black bg-white">
-											<div className="w-full aspect-[16/10] bg-gray-100 border border-black flex flex-col justify-between p-2">
+										<div className="w-[280px] border border-white/20 rounded-xl p-4 flex flex-col gap-4 font-mono text-[10px] text-primary-light bg-deep-surface">
+											<div className="w-full aspect-[16/10] bg-obsidian border border-white/20 flex flex-col justify-between p-2">
 												<span>&lt;img src="path" /&gt;</span>
 												<span>W: 248px</span>
 											</div>
 											<div className="flex flex-col gap-1">
-												<span className="font-bold">
+												<span className="font-bold text-electric-purple">
 													&lt;h3 className="heading"&gt;APEX HOVER&lt;/h3&gt;
 												</span>
-												<span className="text-black/50">
+												<span className="text-soft-lavender">
 													&lt;span className="muted"&gt;$124.00&lt;/span&gt;
 												</span>
 											</div>
-											<div className="py-2 text-center border border-black uppercase font-bold bg-white">
+											<div className="py-2 text-center border border-white/20 uppercase font-bold bg-electric-purple text-white">
 												&lt;button&gt;ADD TO MATRIX&lt;/button&gt;
 											</div>
 										</div>
 									)}
 
 									{fabricTheme === "high-fidelity" && (
-										<div className="w-[280px] bg-white border border-[#1C1A22]/10 rounded-2xl p-4 shadow-md flex flex-col gap-4 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
-											<div className="relative w-full aspect-[16/10] overflow-hidden rounded-xl bg-gray-50 border border-black/5">
+										<div className="w-[280px] bg-deep-surface border border-white/10 rounded-2xl p-4 shadow-md flex flex-col gap-4 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+											<div className="relative w-full aspect-[16/10] overflow-hidden rounded-xl bg-obsidian border border-white/10">
 												<img
 													src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=300&q=80"
 													alt="preview item"
 													className="w-full h-full object-cover filter grayscale contrast-110"
 												/>
-												<span className="absolute top-2 left-2 text-[8px] font-bold bg-[#7B2CBF] text-white px-2 py-0.5 rounded-full uppercase tracking-wider">
+												<span className="absolute top-2 left-2 text-[8px] font-bold bg-electric-purple text-white px-2 py-0.5 rounded-full uppercase tracking-wider">
 													SYSTEM COMPONENT
 												</span>
 											</div>
 											<div className="flex flex-col gap-1">
-												<h4 className="font-heading text-sm font-bold text-black uppercase tracking-tight">
+												<h4 className="font-heading text-sm font-bold text-primary-light uppercase tracking-tight">
 													FABRIC HOVER WIDGET
 												</h4>
-												<p className="font-sans text-xs text-[#1C1A22]/50">
+												<p className="font-sans text-xs text-soft-lavender">
 													$124.00 USD
 												</p>
 											</div>
@@ -1060,8 +1060,8 @@ function ProjectDetails() {
 												type="button"
 												className={`w-full py-2.5 rounded-xl font-sans text-xs font-bold uppercase tracking-wider text-center transition-all ${
 													fabricContrastPass
-														? "bg-[#7B2CBF] text-white hover:bg-[#6A1B9A]"
-														: "bg-[#D8B4FE] text-[#7B2CBF] hover:bg-[#C084FC]"
+														? "bg-electric-purple text-white hover:bg-bright-purple"
+														: "bg-bright-purple text-white hover:bg-electric-purple"
 												}`}
 											>
 												ADD TO MATRIX
@@ -1070,7 +1070,7 @@ function ProjectDetails() {
 									)}
 								</div>
 
-								<div className="flex justify-between text-[10px] font-sans text-black/50 pt-4 border-t border-black/10">
+								<div className="flex justify-between text-[10px] font-sans text-primary-light/50 pt-4 border-t border-white/10">
 									<span>ENCLOSURE: DOUBLE-BEZEL</span>
 									<span>ACCESSIBILITY LEVEL: AAA</span>
 								</div>

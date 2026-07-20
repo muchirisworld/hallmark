@@ -49,27 +49,20 @@ const FRAGMENT_SHADER = `
 
   void main() {
     vec2 st = gl_FragCoord.xy / u_resolution.xy;
-    vec2 m_uv = u_mouse / u_resolution;
     
-    float dist = distance(st, m_uv);
-    
-    // Multi-frequency noise streams
+    // Multi-frequency noise streams for subtle background ambience
     float n1 = snoise(st * 1.5 + vec2(u_time * 0.04));
     float n2 = snoise(st * 4.0 - vec2(u_time * 0.08));
     float combined_noise = (n1 + 0.3 * n2);
     
-    // Core glow base on mouse proximity + drag interaction
-    float radius = 0.25 + u_drag * 0.2;
-    float glow = smoothstep(radius, 0.0, dist) * (1.3 + u_drag * 1.8);
-    
-    // Inject noise turbulence
-    glow += abs(combined_noise) * 0.18 * (1.0 - dist);
+    // Subtle ambient background without cursor-following spotlight gradient
+    float ambient_glow = abs(combined_noise) * 0.06;
     
     // Colors
-    vec3 base_color = vec3(0.05, 0.05, 0.07); // deep charcoal
-    vec3 neon_blue = vec3(0.10, 0.29, 1.0);  // vibrant electric blue #1A4BFF
+    vec3 base_color = vec3(0.039, 0.039, 0.039); // obsidian black #0A0A0A
+    vec3 electric_purple = vec3(0.482, 0.184, 1.0); // electric violet #7B2FFF
     
-    vec3 final_color = mix(base_color, neon_blue, clamp(glow, 0.0, 1.0));
+    vec3 final_color = mix(base_color, electric_purple, clamp(ambient_glow, 0.0, 1.0));
     gl_FragColor = vec4(final_color, 1.0);
   }
 `;
@@ -190,7 +183,7 @@ export default function FooterCTA() {
 			gl.uniform2f(mouseLoc, mouseRef.current.x, mouseRef.current.y);
 			gl.uniform1f(dragLoc, dragRef.current);
 
-			gl.clearColor(0.05, 0.05, 0.07, 1);
+			gl.clearColor(0.039, 0.039, 0.039, 1);
 			gl.clear(gl.COLOR_BUFFER_BIT);
 			gl.drawArrays(gl.TRIANGLES, 0, 6);
 

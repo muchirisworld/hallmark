@@ -46,21 +46,21 @@ export default function Testimonials() {
 				freqY: 0.008,
 				amp: 90,
 				speed: 0.015,
-				color: "rgba(26, 75, 255, 0.06)",
+				color: "rgba(123, 47, 255, 0.08)",
 			},
 			{
 				freqX: 0.002,
 				freqY: 0.012,
 				amp: 70,
 				speed: 0.012,
-				color: "rgba(127, 127, 127, 0.04)",
+				color: "rgba(168, 85, 247, 0.06)",
 			},
 			{
 				freqX: 0.001,
 				freqY: 0.006,
 				amp: 110,
 				speed: 0.01,
-				color: "rgba(26, 75, 255, 0.05)",
+				color: "rgba(196, 168, 255, 0.07)",
 			},
 		];
 

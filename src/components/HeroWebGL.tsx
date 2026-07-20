@@ -89,17 +89,6 @@ export default function HeroWebGL({ isPreloaded = true }: HeroProps) {
 		return () => ctx.revert();
 	}, [isPreloaded]);
 
-	const handleScrollTo = (targetId: string) => {
-		const lenis = (
-			window as unknown as { lenis?: { scrollTo: (targetId: string) => void } }
-		).lenis;
-		if (lenis) {
-			lenis.scrollTo(targetId);
-		} else {
-			document.querySelector(targetId)?.scrollIntoView({ behavior: "smooth" });
-		}
-	};
-
 	return (
 		<section
 			ref={containerRef}
@@ -164,7 +153,6 @@ export default function HeroWebGL({ isPreloaded = true }: HeroProps) {
 							high-performance web pipelines and bespoke software systems.
 						</p>
 					</div>
-
 				</div>
 
 				{/* Center Column (Cell 3): Elegant Empty Column with Center Crosshair */}
@@ -184,7 +172,7 @@ export default function HeroWebGL({ isPreloaded = true }: HeroProps) {
 
 					{/* Center right circle status indicator */}
 					<div className="hero-reveal-cell flex justify-end my-4">
-						<div className="size-4 rounded-full bg-accent-blue shadow-[0_0_12px_rgba(59,130,246,0.6)]" />
+						<div className="size-4 rounded-full bg-accent-blue shadow-[0_0_12px_rgba(123,47,255,0.6)]" />
 					</div>
 
 					{/* Bottom Right Location & Bio Paragraph */}
