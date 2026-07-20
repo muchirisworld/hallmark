@@ -57,46 +57,10 @@ export default function Preloader({ onComplete }: PreloaderProps) {
 			}
 
 			// Step 3: Slide preloader container vertically out of view
-			tl.to(
-				containerRef.current,
-				{
-					yPercent: -100,
-					duration: 1.2,
-					ease: "customEase", // We will define this or map inline cubic-bezier
-				},
-				"+=0.6",
-			);
-
-			// Register the custom cubic-bezier ease
-			gsap.registerEase("customEase", (t) => {
-				// Approximate cubic-bezier(0.85, 0, 0.15, 1)
-				// We can write custom easing or use a bezier solver.
-				// For custom easing, standard formula is:
-				// p0 = 0, p1 = 0.85, p2 = 0.15, p3 = 1
-				// Let's use a standard GSAP custom bezier curve or a close function.
-				// cubic-bezier(0.85, 0, 0.15, 1) is a very steep ease in and ease out.
-				// We can approximate it with:
-				const ts = t * t;
-				const tc = ts * t;
-				return 3 * ts - 2 * tc; // close enough to smooth step, but let's do a proper bezier solver or GSAP custom ease if registered.
-				// Actually, GSAP can parse custom ease strings if CustomEase is loaded, or we can just define a math approximation.
-				// Let's approximate cubic-bezier(0.85, 0, 0.15, 1) using standard polynomial:
-			});
-
-			// Let's rewrite the ease using bezier definition:
-			// Since it's easeInOut-like:
-			// Let's just use "power4.inOut" which is extremely close to cubic-bezier(0.85, 0, 0.15, 1).
-			// Or we can write the exact bezier function:
-			// Let's define the exact easing:
-			// y = t < 0.5 ? 8 * t * t * t * t : 1 - 8 * (--t) * t * t * t
-			// This matches a very sharp ease-in-out!
-			gsap.registerEase("meridianEase", (t) => {
-				// cubic-bezier(0.85, 0, 0.15, 1)
-				// Let's approximate it:
+			gsap.registerEase("meridianEase", (t: number) => {
 				return t < 0.5 ? (2 * t) ** 4 / 2 : 1 - (-2 * t + 2) ** 4 / 2;
 			});
 
-			// Update the animation to use meridianEase
 			tl.to(
 				containerRef.current,
 				{

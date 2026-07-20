@@ -1088,7 +1088,8 @@ function ProjectDetails() {
 							MEASURED RESULTS
 						</h2>
 						<p className="font-sans text-sm md:text-base leading-relaxed opacity-70 max-w-md">
-							Every engagement is measured against the outcomes that matter: leads, pipeline velocity, and time recovered.
+							Every engagement is measured against the outcomes that matter:
+							leads, pipeline velocity, and time recovered.
 						</p>
 					</div>
 
@@ -1116,7 +1117,8 @@ function ProjectDetails() {
 					WANT RESULTS LIKE THIS?
 				</h3>
 				<p className="font-serif text-base md:text-lg italic opacity-60 max-w-md">
-					We work with consultants, agencies, and service businesses who need a site that actually earns its place.
+					We work with consultants, agencies, and service businesses who need a
+					site that actually earns its place.
 				</p>
 				<Link
 					to="/"

@@ -67,6 +67,19 @@ function Home() {
 		if (!isPreloaded) return;
 
 		const ctx = gsap.context(() => {
+			// Parallax curtain effect: scale down and fade out hero as manifesto section slides over it
+			gsap.to(".hero-sticky-container", {
+				scale: 0.94,
+				opacity: 0.4,
+				ease: "none",
+				scrollTrigger: {
+					trigger: "#manifesto-section",
+					start: "top bottom",
+					end: "top top",
+					scrub: true,
+				},
+			});
+
 			// Transition from dark to light theme at the start of Manifesto section
 			ScrollTrigger.create({
 				trigger: "#manifesto-section",
@@ -119,11 +132,17 @@ function Home() {
 			<main
 				className={`transition-opacity duration-500 ${isPreloaded ? "opacity-100" : "opacity-0"}`}
 			>
-				{/* Section 1: Hero WebGL */}
-				<HeroWebGL />
+				{/* Section 1: Hero Sticky Layer */}
+				<div className="hero-sticky-container sticky top-0 z-0 h-screen w-full overflow-hidden origin-center">
+					<HeroWebGL isPreloaded={isPreloaded} />
+				</div>
 
-				{/* Section 2: Manifesto & Stats */}
-				<div id="manifesto-section" ref={manifestoRef}>
+				{/* Section 2: Manifesto & Stats (Curtain layer sliding over hero) */}
+				<div
+					id="manifesto-section"
+					ref={manifestoRef}
+					className="relative z-10 shadow-[0_-30px_70px_rgba(0,0,0,0.7)]"
+				>
 					<ManifestoStats onThemeFlip={setIsDarkTheme} />
 				</div>
 

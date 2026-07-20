@@ -60,7 +60,11 @@ export default function Header() {
 	};
 
 	return (
-		<header className="fixed top-0 left-0 z-50 w-full">
+		<header
+			className={`fixed top-0 left-0 z-50 w-full transition-all duration-300 ${
+				!isActive ? "mix-blend-difference" : ""
+			}`}
+		>
 			{/* Dim overlay — grows with the drawer */}
 			<motion.div
 				variants={background}
@@ -78,7 +82,7 @@ export default function Header() {
 				className={`relative z-10 flex h-[60px] items-center justify-center px-5 transition-colors duration-500 md:h-[70px] md:px-10 ${
 					isActive
 						? "bg-primary-light text-primary-dark"
-						: "bg-primary-dark/70 text-primary-light backdrop-blur-md"
+						: "bg-transparent text-white"
 				}`}
 			>
 				{/* Logo — absolute left */}
@@ -90,7 +94,7 @@ export default function Header() {
 					>
 						<svg
 							viewBox="0 0 100 100"
-							className="size-4 text-accent-blue"
+							className="size-4 text-current"
 							fill="none"
 							stroke="currentColor"
 							strokeWidth="2.5"
