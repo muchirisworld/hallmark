@@ -16,12 +16,12 @@ export const links: NavLink[] = [
 		src: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80",
 	},
 	{
-		title: "Studio",
+		title: "Approach",
 		href: "#studio",
 		src: "https://images.unsplash.com/photo-1542744094-3a31f103e35f?auto=format&fit=crop&w=600&q=80",
 	},
 	{
-		title: "Archive",
+		title: "Process",
 		href: "#archive",
 		src: "https://images.unsplash.com/photo-1501472312651-726afd116ff1?auto=format&fit=crop&w=600&q=80",
 	},

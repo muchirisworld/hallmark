@@ -306,10 +306,10 @@ export default function FooterCTA() {
 			{/* Main Header Prompt */}
 			<div className="relative z-10 flex flex-col justify-center items-center text-center mt-12 md:mt-24">
 				<h2 className="font-heading text-6xl md:text-8xl lg:text-[7.5rem] font-bold uppercase tracking-tighter leading-none">
-					TELL US WHAT
+					READY TO BUILD
 				</h2>
 				<span className="font-serif text-3xl md:text-5xl lg:text-6xl italic lowercase text-accent-blue mt-4">
-					you are building.
+					a pipeline, not a brochure?
 				</span>
 			</div>
 
@@ -326,7 +326,7 @@ export default function FooterCTA() {
 						onMouseEnter={() => setIsHovered(true)}
 						onMouseLeave={() => setIsHovered(false)}
 					>
-						{isHovered ? "SAY HI" : "START A PROJECT"}
+						{isHovered ? "LET'S TALK" : "BOOK A CALL"}
 					</button>
 				</div>
 			</div>
@@ -336,16 +336,16 @@ export default function FooterCTA() {
 				{/* Left corner details */}
 				<div className="flex flex-col gap-1 text-xs">
 					<span className="font-bold tracking-wide text-primary-light">
-						MERIDIAN STUDIO
+						THE COMPANY
 					</span>
 					<span className="text-text-muted-2 uppercase tracking-widest">
-						40.7128° N, 74.0060° W {"//"} NEW YORK
+						DESIGN & ENGINEERING STUDIO
 					</span>
 				</div>
 
 				{/* Center details */}
 				<div className="text-[10px] text-text-muted-2 uppercase tracking-widest text-left md:text-center">
-					©2026 MERIDIAN · DESIGN THAT EARNS ITS PLACE
+					©2026 THE COMPANY · WEBSITES THAT WORK
 				</div>
 
 				{/* External Portfolios */}

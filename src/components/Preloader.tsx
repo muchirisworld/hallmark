@@ -117,7 +117,7 @@ export default function Preloader({ onComplete }: PreloaderProps) {
 			className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-primary-dark text-primary-light"
 		>
 			<div className="flex flex-col items-center gap-6">
-				{/* Meridian Icon: Two intersecting semi-circles forming a central meridian axis */}
+				{/* Logo Icon: Two intersecting semi-circles */}
 				<svg
 					ref={iconRef}
 					viewBox="0 0 100 100"
@@ -126,12 +126,12 @@ export default function Preloader({ onComplete }: PreloaderProps) {
 					stroke="currentColor"
 					strokeWidth="1.5"
 				>
-					<title>Meridian Geometric Logo</title>
+					<title>The Company Logo</title>
 					{/* Left semi-circle */}
 					<path d="M 42,20 A 30,30 0 0,0 42,80" />
 					{/* Right semi-circle */}
 					<path d="M 58,20 A 30,30 0 0,1 58,80" />
-					{/* Central meridian vertical axis */}
+					{/* Central vertical axis */}
 					<line x1="50" y1="12" x2="50" y2="88" strokeDasharray="3,3" />
 				</svg>
 
@@ -139,10 +139,10 @@ export default function Preloader({ onComplete }: PreloaderProps) {
 					ref={textRef}
 					className="font-heading text-2xl font-bold tracking-[0.4em] uppercase text-primary-light select-none flex"
 				>
-					{"MERIDIAN".split("").map((char, i) => (
+					{"THE COMPANY".split("").map((char, i) => (
 						// biome-ignore lint/suspicious/noArrayIndexKey: stable character list
 						<span key={i} className="char-span inline-block">
-							{char}
+							{char === " " ? "\u00A0" : char}
 						</span>
 					))}
 				</div>

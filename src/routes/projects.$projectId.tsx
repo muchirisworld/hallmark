@@ -44,125 +44,125 @@ const projectData: Record<
 	"norr-systems": {
 		id: "norr-systems",
 		title: "NORR SYSTEMS",
-		subtitle: "Brand Identity & Industrial Interface Design",
+		subtitle: "Web Platform, Lead Capture & Intake Automation",
 		year: "2024",
 		client: "Norr Systems AS",
-		role: "Lead Design Agency",
+		role: "Design & Engineering",
 		services: [
-			"Visual Identity",
-			"Design System",
-			"Maritime Controls",
-			"Hardware Integration",
+			"Positioning & Messaging",
+			"Website Design & Build",
+			"Lead Capture System",
+			"CRM Integration",
 		],
-		themeColor: "#1A4BFF", // Accent Blue
+		themeColor: "#1A4BFF",
 		textColor: "text-white",
 		bgColor: "bg-[#0A0B0E]",
-		tag: "MARITIME ENGINE AUTOMATION",
+		tag: "B2B SERVICE BUSINESS",
 		heroImage:
 			"https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80",
 		overview:
-			"Norr Systems engineers high-reliability maritime automation controllers. We designed a visual language and interface system that translates the heavy mechanical reality of industrial shipping into precise, high-performance software aesthetics.",
+			"Norr Systems is a B2B engineering consultancy with a strong reputation and a weak web presence. Inbound leads were inconsistent and the site failed to communicate their offer clearly to new visitors. We redesigned the positioning, rebuilt the site from the ground up, and wired in a structured intake system.",
 		challenge:
-			"Industrial automation software is notorious for cluttered interfaces and poor readability. Norr Systems required a robust design system that works flawlessly on high-vibration bridge screens in low-light environments.",
+			"Their previous site described what they do in technical jargon that only existing clients understood. New visitors had no way to self-qualify, and there was no structured path from interest to contact. Leads either bounced or went cold.",
 		solution:
-			"We engineered a modular maritime dashboard with high-contrast indicator tracks, tactile UI controls, and a brutalist brand identity that reflects the raw power of ship engines.",
+			"We rewrote their positioning from the ground up, restructured the site around the buyer journey, and built a multi-step intake form that qualifies leads before they reach the sales team. The CRM integration ensures every submission is logged, tagged, and followed up automatically.",
 		metrics: [
-			{ label: "Bridge Operator Response Time", value: "-42%" },
-			{ label: "System Status Scannability", value: "99.8%" },
-			{ label: "Custom Hardware Modules Designed", value: "24" },
+			{ label: "Qualified Inbound Leads (Monthly)", value: "+3.4x" },
+			{ label: "Avg. Lead Response Time", value: "< 4min" },
+			{ label: "Unqualified Enquiries Filtered", value: "68%" },
 		],
 	},
 	"atlas-coffee": {
 		id: "atlas-coffee",
 		title: "ATLAS COFFEE",
-		subtitle: "Tactile Packaging & Sensory Mapping System",
+		subtitle: "Brand Positioning, Site Redesign & Acquisition Flow",
 		year: "2025",
 		client: "Atlas Roasters Co.",
-		role: "Packaging & Art Direction",
+		role: "Positioning & Web",
 		services: [
-			"Packaging Design",
-			"Sensory Mapping System",
-			"Typography Purity",
-			"Illustration",
+			"Positioning & Messaging",
+			"Website Design & Build",
+			"Email Capture Flow",
+			"Checkout Optimisation",
 		],
-		themeColor: "#C86446", // Terracotta
+		themeColor: "#C86446",
 		textColor: "text-[#2B2A27]",
-		bgColor: "bg-[#F7F5F0]", // Cream/Paper
-		tag: "SPECIALTY SINGLE-ORIGIN PACKAGING",
+		bgColor: "bg-[#F7F5F0]",
+		tag: "DTC CONSUMER BRAND",
 		heroImage:
 			"https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=1200&q=80",
 		overview:
-			"Atlas Coffee sources micro-lot specialty coffees from isolated volcanic regions. We created an editorial brand experience and physical packaging concept that treats coffee bag tags as premium topographic maps of flavor profiles.",
+			"Atlas Coffee sources exceptional single-origin beans but their online store was losing visitors at every step. The homepage was cluttered, the brand had no clear voice, and the checkout path was four clicks too long. We rebuilt the brand message, the site, and the conversion flow.",
 		challenge:
-			"Specialty coffee shelves are crowded. The packaging needed to feel expensive, physical, and clearly communicate complex flavor profiles and roasting metrics at a glance.",
+			"The existing site tried to say too many things at once. There was no clear reason to buy, no urgency, and no email capture to retain visitors who weren't ready to purchase immediately. Cart abandonment was above 81%.",
 		solution:
-			"We designed a multi-layered label layout using fine linework, variable serif headings, and color-coded sensory bands. The tactile layout feels like structured editorial book-binding.",
+			"We simplified the homepage to a single proposition, introduced a tasting quiz that captures emails while personalising the product recommendation, and reduced the checkout to two steps. The brand voice was rewritten to feel confident and direct rather than generic.",
 		metrics: [
-			{ label: "Shelf Standout Purchase Conversion", value: "+38%" },
-			{ label: "Packaging Material Sustainability", value: "100%" },
-			{ label: "Regional Flavors Mapped", value: "62" },
+			{ label: "Cart Abandonment Rate", value: "-31%" },
+			{ label: "Email List Growth (90 days)", value: "+2,100" },
+			{ label: "Average Order Value", value: "+22%" },
 		],
 	},
 	"kinetic-labs": {
 		id: "kinetic-labs",
 		title: "KINETIC LABS",
-		subtitle: "High-Fidelity Motion Physics Simulation Engine",
+		subtitle: "Product Site, Onboarding Flow & Trial Activation",
 		year: "2025",
 		client: "Kinetic Softworks",
-		role: "Product Design & WebGL",
+		role: "Design, Engineering & Systems",
 		services: [
-			"UX/UI Design",
-			"Interactive Simulation",
-			"WebGL Shader Coding",
-			"React Component Library",
+			"Positioning & Messaging",
+			"Website Design & Build",
+			"Onboarding Flow",
+			"Trial-to-Paid Automation",
 		],
-		themeColor: "#00FF87", // Phosphor Green
+		themeColor: "#00FF87",
 		textColor: "text-white",
-		bgColor: "bg-[#050505]", // OLED Black
-		tag: "INTERACTIVE PHYSICS SANDBOX",
+		bgColor: "bg-[#050505]",
+		tag: "B2B SOFTWARE PRODUCT",
 		heroImage:
 			"https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&w=1200&q=80",
 		overview:
-			"Kinetic Labs is a software suite that simulates physical force distributions for structural engineering. We created a dark, glowing developer interface that visualizes complex spring physics, stress calculations, and matrix equations.",
+			"Kinetic Labs builds simulation software for structural engineers. Their product was technically exceptional but the marketing site failed to communicate its value to non-technical buyers — the people who sign the purchase orders. Trial signups were low and churn from the free tier was high.",
 		challenge:
-			"Engineers need to tune parameters like mass, stiffness, and damping, but static dashboards fail to show how these physical forces interact in real-time.",
+			"The site was written for engineers, but purchasing decisions were made by project managers and procurement leads who needed to understand business impact, not physics equations. The onboarding flow also had no guided path, causing most trial users to drop off before seeing value.",
 		solution:
-			"We built an ethereal glass workbench UI complete with interactive parameters. We integrated WebGL animations to instantly visualize stress fields and spring compression graphs.",
+			"We restructured the site into two distinct paths — one for technical users, one for buyers — and rebuilt the onboarding sequence around a single 'aha moment' within the first session. Automated follow-ups re-engage trial users who stall before activating.",
 		metrics: [
-			{ label: "Stress Model Calculation Accuracy", value: "99.98%" },
-			{ label: "Real-time Simulation Frame Rate", value: "120 FPS" },
-			{ label: "Interactive Controls Render Speed", value: "<4ms" },
+			{ label: "Trial-to-Paid Conversion Rate", value: "+58%" },
+			{ label: "Onboarding Completion Rate", value: "74%" },
+			{ label: "Demo Request Volume", value: "+2.9x" },
 		],
 	},
 	"apex-fabric": {
 		id: "apex-fabric",
 		title: "APEX FABRIC",
-		subtitle: "Enterprise Multi-Brand Design System",
+		subtitle: "Operations Systems, Workflow Design & Process Automation",
 		year: "2026",
 		client: "Apex Enterprise Group",
-		role: "System Architects & Core Developers",
+		role: "Systems & Automation",
 		services: [
-			"Design System",
-			"Accessibility Audit",
-			"React/Tailwind Library",
-			"Figma Automation",
+			"Workflow Mapping",
+			"Process Automation",
+			"CRM Configuration",
+			"Internal Tooling",
 		],
-		themeColor: "#7B2CBF", // Indigo Purple
+		themeColor: "#7B2CBF",
 		textColor: "text-[#1C1A22]",
-		bgColor: "bg-[#FDFCFF]", // Soft Grey-White
-		tag: "DESIGN SYSTEMS PLATFORM",
+		bgColor: "bg-[#FDFCFF]",
+		tag: "OPERATIONS & AUTOMATION",
 		heroImage:
 			"https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
 		overview:
-			"Apex Fabric is an enterprise-wide design system connecting three distinct B2B SaaS platforms. We designed the core layout grid, typography ratios, WCAG-certified tokens, and responsive web component catalog.",
+			"Apex Group manages three separate service lines, each with its own team, client base, and delivery process. Work was tracked in spreadsheets, handoffs happened over email, and no one had a reliable view of pipeline status across the business. We mapped, designed, and automated their core operations.",
 		challenge:
-			"Consistent layout spacing and accessibility compliance were drifting across three remote developer teams working on distinct frameworks.",
+			"Manual handoffs between sales, delivery, and finance meant work was regularly duplicated or delayed. There was no single source of truth for client status, billing triggers were missed, and new team members took 3–4 weeks to become productive.",
 		solution:
-			"We engineered a single-source token system using modern CSS properties and built a dynamic preview environment where developers can test component state transitions, layout ratios, and contrast ratios on the fly.",
+			"We mapped every operational touchpoint, eliminated redundant steps, and built a unified workflow across their CRM, project tracker, and billing system. Automated triggers now handle status updates, invoice generation, and team notifications without manual intervention.",
 		metrics: [
-			{ label: "Developer Component Re-use", value: "+84%" },
-			{ label: "Accessibility Audit Score (WCAG AAA)", value: "100%" },
-			{ label: "Time-to-Production Deploy", value: "-65%" },
+			{ label: "Hours Saved Per Week (Operations)", value: "19hrs" },
+			{ label: "New Team Onboarding Time", value: "-72%" },
+			{ label: "Missed Billing Instances", value: "0" },
 		],
 	},
 };
@@ -350,7 +350,7 @@ function ProjectDetails() {
 			<div className="flex h-screen flex-col items-center justify-center bg-black text-white">
 				<h1 className="font-heading text-2xl font-bold">PROJECT NOT FOUND</h1>
 				<Link to="/" className="mt-4 text-accent-blue underline">
-					Return to Studio
+					Return home
 				</Link>
 			</div>
 		);
@@ -443,7 +443,7 @@ function ProjectDetails() {
 				<div className="md:col-span-4 flex flex-col gap-12 border-l border-current/10 pl-8">
 					<div>
 						<h4 className="font-heading text-xs font-bold tracking-widest text-accent-blue uppercase mb-4">
-							[ THE SUMMARY ]
+							[ THE WORK ]
 						</h4>
 						<p className="font-sans text-sm leading-relaxed opacity-80">
 							{project.overview}
@@ -471,10 +471,10 @@ function ProjectDetails() {
 				<div className="md:col-span-8 flex flex-col gap-16">
 					<div>
 						<span className="font-sans text-xs tracking-widest opacity-40 uppercase">
-							01 / THE CHALLENGE
+							01 / THE PROBLEM
 						</span>
 						<h3 className="font-heading text-2xl md:text-4xl font-bold uppercase mt-4 tracking-tight">
-							Solving visual noise and operational friction.
+							Why their pipeline was broken.
 						</h3>
 						<p className="font-sans text-base leading-relaxed opacity-80 mt-6">
 							{project.challenge}
@@ -483,10 +483,10 @@ function ProjectDetails() {
 
 					<div>
 						<span className="font-sans text-xs tracking-widest opacity-40 uppercase">
-							02 / THE SOLUTIONS
+							02 / THE BUILD
 						</span>
 						<h3 className="font-heading text-2xl md:text-4xl font-bold uppercase mt-4 tracking-tight">
-							Precision interfaces engineered with physical intent.
+							What we built and how it works.
 						</h3>
 						<p className="font-sans text-base leading-relaxed opacity-80 mt-6">
 							{project.solution}
@@ -1085,11 +1085,10 @@ function ProjectDetails() {
 				<div className="border-t border-current/10 pt-16 flex flex-col gap-12 md:gap-20">
 					<div className="flex flex-col md:flex-row md:items-start justify-between gap-6">
 						<h2 className="font-heading text-2xl md:text-4xl font-extrabold uppercase max-w-sm tracking-tight leading-tight">
-							MEASURED IMPACT & BENCHMARKS
+							MEASURED RESULTS
 						</h2>
 						<p className="font-sans text-sm md:text-base leading-relaxed opacity-70 max-w-md">
-							Every engagement is measured against rigorous engineering
-							performance, cognitive speed, and brand differentiation standards.
+							Every engagement is measured against the outcomes that matter: leads, pipeline velocity, and time recovered.
 						</p>
 					</div>
 
@@ -1114,17 +1113,16 @@ function ProjectDetails() {
 			{/* FOOTER CALL-TO-ACTION */}
 			<section className="scroll-section border-t border-current/10 py-24 md:py-32 text-center flex flex-col items-center justify-center gap-8 bg-black/20">
 				<h3 className="font-heading text-3xl md:text-5xl font-black uppercase tracking-tight">
-					INTERESTED IN COLLABORATING?
+					WANT RESULTS LIKE THIS?
 				</h3>
 				<p className="font-serif text-base md:text-lg italic opacity-60 max-w-md">
-					We partner with teams that value intentional design, motion physics,
-					and clean code.
+					We work with consultants, agencies, and service businesses who need a site that actually earns its place.
 				</p>
 				<Link
 					to="/"
 					className="group inline-flex items-center gap-3 font-heading text-xs font-bold tracking-widest uppercase border border-current hover:bg-white hover:text-black hover:border-white rounded-full px-8 py-4 transition-all duration-300 mt-4 active:scale-98"
 				>
-					LET'S TALK
+					BOOK A CALL
 					<ChevronRight className="size-4 group-hover:translate-x-1 transition-transform" />
 				</Link>
 			</section>

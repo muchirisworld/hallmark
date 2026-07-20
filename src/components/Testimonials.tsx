@@ -3,16 +3,16 @@ import { useEffect, useRef } from "react";
 const testimonials = [
 	{
 		quote:
-			"They worked as if it were their own product. Their engineering depth is matched only by their absolute commitment to typography and aesthetic precision.",
+			"We were getting traffic but almost no inquiries. They rebuilt the site and the intake flow. Within six weeks we had a consistent stream of qualified leads coming in through the contact form.",
 		author: "MARCUS CHEN",
-		role: "HEAD OF PRODUCT, NORR SYSTEMS",
+		role: "FOUNDER, NORR SYSTEMS",
 		year: "2024",
 	},
 	{
 		quote:
-			"Meridian cuts through the typical agency overhead. The systems they delivered reshaped our industry trajectory and compressed our launch timeline.",
+			"The Company understood our positioning problem before we did. They didn't just build a website — they gave us a clear message, a structure that converts, and follow-up automation we actually use.",
 		author: "ELENA ROSTOVA",
-		role: "FOUNDER, ATLAS COFFEE",
+		role: "PRINCIPAL CONSULTANT, ATLAS ADVISORY",
 		year: "2025",
 	},
 ];
@@ -127,10 +127,12 @@ export default function Testimonials() {
 				{/* Header */}
 				<div className="flex flex-col gap-2">
 					<span className="font-sans text-xs font-bold tracking-widest text-text-muted-2 uppercase">
-						[ TRUST ]
+						[ CLIENT RESULTS ]
 					</span>
 					<h2 className="font-heading text-3xl md:text-5xl font-extrabold uppercase tracking-tighter">
-						CLIENTS SAY
+						IN THEIR
+						<br />
+						OWN WORDS
 					</h2>
 				</div>
 

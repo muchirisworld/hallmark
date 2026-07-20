@@ -96,12 +96,12 @@ export default function Header() {
 							strokeWidth="2.5"
 							aria-hidden
 						>
-							<title>Meridian</title>
+							<title>The Company</title>
 							<path d="M 42,20 A 30,30 0 0,0 42,80" />
 							<path d="M 58,20 A 30,30 0 0,1 58,80" />
 							<line x1="50" y1="12" x2="50" y2="88" strokeDasharray="3,3" />
 						</svg>
-						<span>Meridian</span>
+						<span>The Company</span>
 					</Link>
 				</div>
 

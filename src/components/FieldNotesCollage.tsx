@@ -9,33 +9,33 @@ if (typeof window !== "undefined") {
 const images = [
 	{
 		src: "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=400&q=80",
-		label: "NOTE_08 // VECTORS",
+		label: "NOTE_08 // DISCOVERY",
 		pos: { top: "10%", left: "10%", width: "220px", height: "280px" },
-		depth: 0.8, // floats slower (heavy/deep background layer)
+		depth: 0.8,
 	},
 	{
 		src: "https://images.unsplash.com/photo-1501472312651-726afd116ff1?auto=format&fit=crop&w=400&q=80",
-		label: "NOTE_12 // GEOMETRY",
+		label: "NOTE_12 // ARCHITECTURE",
 		pos: { top: "15%", right: "8%", width: "280px", height: "200px" },
-		depth: 1.5, // floats faster (closer foreground layer)
+		depth: 1.5,
 	},
 	{
 		src: "https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=400&q=80",
-		label: "NOTE_19 // LIGHT",
+		label: "NOTE_19 // SYSTEMS",
 		pos: { bottom: "12%", left: "12%", width: "240px", height: "240px" },
-		depth: 1.0, // standard layer
+		depth: 1.0,
 	},
 	{
 		src: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=400&q=80",
-		label: "NOTE_22 // CONTRAST",
+		label: "NOTE_22 // PIPELINE",
 		pos: { bottom: "10%", right: "12%", width: "230px", height: "300px" },
-		depth: 1.25, // medium-fast layer
+		depth: 1.25,
 	},
 	{
 		src: "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&w=400&q=80",
-		label: "NOTE_45 // STRUCT",
+		label: "NOTE_45 // DELIVERY",
 		pos: { top: "42%", left: "40%", width: "300px", height: "220px" },
-		depth: 0.6, // very slow background layer
+		depth: 0.6,
 	},
 ];
 
@@ -187,10 +187,10 @@ export default function FieldNotesCollage() {
 			{/* Title Header */}
 			<div className="flex flex-col gap-2 z-10">
 				<span className="font-sans text-xs font-bold tracking-widest text-text-muted-1 uppercase">
-					[ ARCHIVES ]
+					[ PROCESS ]
 				</span>
 				<h2 className="font-heading text-3xl md:text-5xl font-extrabold uppercase tracking-tighter">
-					FIELD NOTES
+					PROCESS NOTES
 				</h2>
 			</div>
 
@@ -232,10 +232,10 @@ export default function FieldNotesCollage() {
 			{/* Bottom Footer Label */}
 			<div className="flex justify-between items-end w-full z-10">
 				<span className="font-serif text-sm italic text-text-muted-1 lowercase">
-					interactive physics canvas
+					interactive document canvas
 				</span>
 				<span className="font-sans text-[10px] font-bold tracking-widest text-text-muted-1 uppercase">
-					©2026 MERIDIAN
+					©2026 THE COMPANY
 				</span>
 			</div>
 		</section>

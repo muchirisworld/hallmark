@@ -11,28 +11,28 @@ const projects = [
 	{
 		id: "norr-systems",
 		title: "NORR SYSTEMS",
-		subtitle: "Brand Identity, 2024",
+		subtitle: "Web Platform & Lead System, 2024",
 		image:
 			"https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
 	},
 	{
 		id: "atlas-coffee",
 		title: "ATLAS COFFEE",
-		subtitle: "Packaging, 2025",
+		subtitle: "Brand & Acquisition Flow, 2025",
 		image:
 			"https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=800&q=80",
 	},
 	{
 		id: "kinetic-labs",
 		title: "KINETIC LABS",
-		subtitle: "Digital Product, 2025",
+		subtitle: "Product Site & Onboarding, 2025",
 		image:
 			"https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&w=800&q=80",
 	},
 	{
 		id: "apex-fabric",
 		title: "APEX FABRIC",
-		subtitle: "Design Systems, 2026",
+		subtitle: "Systems & Automation, 2026",
 		image:
 			"https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
 	},
@@ -153,15 +153,15 @@ export default function HorizontalPortfolio() {
 				{/* Intro Panel */}
 				<div className="flex flex-col justify-center min-w-[300px] md:min-w-[450px] shrink-0 select-none">
 					<span className="font-sans text-xs font-bold tracking-widest text-text-muted-1 uppercase">
-						[ THE PROOF. ]
+						[ SELECTED WORK. ]
 					</span>
 					<h2 className="font-heading text-4xl md:text-6xl font-extrabold uppercase mt-4 tracking-tighter">
-						SELECTED
+						CLIENT
 						<br />
-						WORK
+						RESULTS
 					</h2>
 					<p className="font-serif text-base md:text-lg italic text-text-muted-1 mt-6 lowercase">
-						Scroll to navigate the archives.
+						scroll to see what we built.
 					</p>
 				</div>
 

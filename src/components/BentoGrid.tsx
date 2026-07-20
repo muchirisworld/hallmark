@@ -38,16 +38,16 @@ export default function BentoGrid() {
 
 	const insights = [
 		{
-			title: "Senior people only",
-			text: "We do not delegate work to junior interns. You interface directly with the principals who own the studio, ensuring every decision is backed by deep experience.",
+			title: "You work with us directly",
+			text: "No account managers, no handoffs to juniors. Every engagement runs through the people who own the work — which means faster decisions, cleaner outcomes, and no context lost in translation.",
 		},
 		{
-			title: "Few projects, deep focus",
-			text: "We limit our active client pipeline to three engagements at any time. This guarantees that your product receives our absolute undivided attention and raw focus.",
+			title: "Three clients at a time",
+			text: "We limit active engagements to three. Your project gets our full attention — not a slice of an overstretched team. Focused work produces better systems than distributed effort.",
 		},
 		{
-			title: "Built on purpose",
-			text: "We refuse to scale for the sake of headcount. Being a small, highly effective group lets us ship faster, cut bureaucracy, and hold a premium quality bar.",
+			title: "Function before form",
+			text: "Every decision is measured against one question: does this help the client acquire or convert? We build things that perform, not things that impress in screenshots.",
 		},
 	];
 
@@ -61,12 +61,12 @@ export default function BentoGrid() {
 				<div className="md:sticky md:top-28 self-start flex flex-col gap-12 py-4">
 					<div className="flex flex-col gap-2">
 						<span className="font-sans text-xs font-bold tracking-widest text-text-muted-1 uppercase">
-							[ THE ARCHITECTURE ]
+							[ HOW WE WORK ]
 						</span>
 						<h2 className="font-heading text-4xl md:text-6xl font-extrabold uppercase tracking-tighter">
-							HOW WE
+							OUR
 							<br />
-							OPERATE
+							APPROACH
 						</h2>
 					</div>
 
@@ -96,7 +96,7 @@ export default function BentoGrid() {
 							className="w-full h-full object-cover filter grayscale contrast-110"
 						/>
 						<div className="absolute bottom-4 left-4 font-sans text-xs text-primary-light/60">
-							[ 01 / STRENGTH IN FOCUS ]
+							[ 01 / DIRECT ACCESS ]
 						</div>
 					</div>
 
@@ -107,7 +107,7 @@ export default function BentoGrid() {
 							className="w-full h-full object-cover filter grayscale contrast-110"
 						/>
 						<div className="absolute bottom-4 left-4 font-sans text-xs text-primary-light/60">
-							[ 02 / INTENTIONAL CRAFT ]
+							[ 02 / FOCUSED WORK ]
 						</div>
 					</div>
 
@@ -118,7 +118,7 @@ export default function BentoGrid() {
 							className="w-full h-full object-cover filter grayscale contrast-110"
 						/>
 						<div className="absolute bottom-4 left-4 font-sans text-xs text-primary-light/60">
-							[ 03 / SYSTEM ARCHITECTURE ]
+							[ 03 / OUTCOMES FIRST ]
 						</div>
 					</div>
 				</div>

@@ -256,16 +256,16 @@ export default function HeroWebGL() {
 
 			{/* Hero Content Overlay */}
 			<div className="absolute inset-0 flex flex-col items-center justify-center text-center px-4 z-10">
-				<h1 className="font-heading text-7xl md:text-[10rem] lg:text-[13rem] font-bold uppercase tracking-tighter leading-none text-primary-light flex">
-					{"MERIDIAN".split("").map((char, i) => (
+				<h1 className="font-heading text-7xl md:text-[10rem] lg:text-[13rem] font-bold uppercase tracking-tighter leading-none text-primary-light flex flex-wrap justify-center">
+					{"THE COMPANY".split("").map((char, i) => (
 						// biome-ignore lint/suspicious/noArrayIndexKey: stable letter strings
 						<span key={i} className="hero-char inline-block">
-							{char}
+							{char === " " ? "\u00A0" : char}
 						</span>
 					))}
 				</h1>
 				<p className="hero-sub font-serif text-lg md:text-2xl italic lowercase text-text-muted-2 mt-6 max-w-xl md:max-w-2xl leading-relaxed">
-					Design that earns its place, built by a small team on purpose.
+					we build websites that work as pipelines, not placeholders.
 				</p>
 			</div>
 
@@ -276,7 +276,7 @@ export default function HeroWebGL() {
 					className="w-full h-full animate-spin"
 					style={{ animationDuration: "25s" }}
 				>
-					<title>Meridian Rotating Badge</title>
+					<title>The Company Rotating Badge</title>
 					<path
 						id="circleStampPath"
 						d="M 50,50 m -35,0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0"
@@ -284,7 +284,7 @@ export default function HeroWebGL() {
 					/>
 					<text className="font-heading text-[7.5px] uppercase font-bold fill-current tracking-[0.25em]">
 						<textPath href="#circleStampPath" startOffset="0%">
-							MERIDIAN STUDIO · SMALL TEAM ON PURPOSE ·&nbsp;
+							THE COMPANY · DESIGN & ENGINEERING ·&nbsp;
 						</textPath>
 					</text>
 				</svg>

@@ -31,7 +31,7 @@ export default function Footer() {
 					exit="exit"
 					className="inline-block font-sans text-[10px] uppercase tracking-[0.2em] text-primary-dark/40"
 				>
-					{"NYC // GMT-4"}
+					{"DESIGN & ENGINEERING STUDIO"}
 				</motion.span>
 			</li>
 		</ul>

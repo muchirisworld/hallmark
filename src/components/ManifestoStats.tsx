@@ -18,7 +18,7 @@ export default function ManifestoStats({ onThemeFlip }: ManifestoStatsProps) {
 	const secondTextRef = useRef<HTMLParagraphElement>(null);
 
 	const manifestoText =
-		"We believe in software that has a reason to exist. In design that isn't just decoration, but structure. A small team, working in one room, building with intention. We don't scale for the sake of scaling. We ship work that earns its place.";
+		"Most websites are expensive brochures. They look polished and do nothing. We build the other kind — systems that capture attention, qualify leads, and move people to act. For consultants, agencies, and service businesses who should be winning more online.";
 
 	useEffect(() => {
 		const container = containerRef.current;
@@ -105,13 +105,13 @@ export default function ManifestoStats({ onThemeFlip }: ManifestoStatsProps) {
 
 	const marqueeItems = (
 		<>
-			<span>MERIDIAN STUDIO</span>
+			<span>THE COMPANY</span>
 			<span className="size-2.5 bg-accent-blue rotate-45 shrink-0" />
-			<span>CRAFTING THE PERMANENT</span>
+			<span>DESIGN & ENGINEERING</span>
 			<span className="size-2.5 bg-accent-blue rotate-45 shrink-0" />
-			<span>SMALL TEAM ON PURPOSE</span>
+			<span>PIPELINE OVER DECORATION</span>
 			<span className="size-2.5 bg-accent-blue rotate-45 shrink-0" />
-			<span>BUILT TO OUTLAST THE SLOP</span>
+			<span>BUILT TO CONVERT</span>
 			<span className="size-2.5 bg-accent-blue rotate-45 shrink-0" />
 		</>
 	);

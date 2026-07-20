@@ -5,36 +5,36 @@ import { useEffect, useRef, useState } from "react";
 const competencies = [
 	{
 		num: "01",
-		name: "BRAND IDENTITY",
-		desc: "Visual systems, strategy, logo marks, and type design.",
+		name: "POSITIONING & MESSAGING",
+		desc: "Clarify what you do, who it's for, and why it matters. We define the offer, the audience, and the language that makes the right people act.",
 		image:
 			"https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80",
 	},
 	{
 		num: "02",
-		name: "DIGITAL PRODUCT",
-		desc: "Responsive interfaces, user experiences, and design systems.",
+		name: "WEBSITE DESIGN & BUILD",
+		desc: "Responsive, fast, and built to convert. Every page is designed to move a visitor from curiosity to contact — no wasted real estate.",
 		image:
 			"https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=600&q=80",
 	},
 	{
 		num: "03",
-		name: "MOTION AND FILM",
-		desc: "3D visual assets, generative media, and kinetic art.",
+		name: "LEAD CAPTURE SYSTEMS",
+		desc: "Forms, flows, and CRM integrations that ensure no lead falls through. We wire your site into a structured intake process that works while you sleep.",
 		image:
 			"https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&w=600&q=80",
 	},
 	{
 		num: "04",
-		name: "ART DIRECTION",
-		desc: "Editorial campaigns, typography hierarchy, and photography.",
+		name: "WORKFLOW AUTOMATION",
+		desc: "We map and automate the manual steps between a lead arriving and a contract being signed — follow-ups, onboarding, proposals, and more.",
 		image:
 			"https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80",
 	},
 	{
 		num: "05",
-		name: "DESIGN SYSTEMS",
-		desc: "Component libraries, UI frameworks, and design tokens.",
+		name: "DIGITAL INFRASTRUCTURE",
+		desc: "Backend systems, hosting architecture, and technical foundations that support growth without breaking. Reliable by design, not by accident.",
 		image:
 			"https://images.unsplash.com/photo-1542744094-3a31f103e35f?auto=format&fit=crop&w=600&q=80",
 	},
@@ -109,10 +109,12 @@ export default function MaskingAccordion() {
 				{/* Section Header */}
 				<div className="flex flex-col gap-2">
 					<span className="font-sans text-xs font-bold tracking-widest text-text-muted-1 uppercase">
-						[ CAPABILITIES ]
+						[ SERVICES ]
 					</span>
 					<h2 className="font-heading text-3xl md:text-5xl font-extrabold uppercase tracking-tighter">
-						OUR COMPETENCIES
+						WHAT WE
+						<br />
+						DELIVER
 					</h2>
 				</div>
 
